@@ -17,7 +17,7 @@ rotary = None
 import random
 
 gok = None
-MAX_GETAL = 5
+MAX_GETAL = 50
 geheim = None
 pogingen = None
 
@@ -55,7 +55,7 @@ def nieuw_spel():
   lblHint.set_text("Draai en druk")
   
   page0.screen_load()
-  print(f"Geheim: {geheim}")
+  #print(f"Geheim: {geheim}")
 
 
 #Bij WIN! wordt een melodie gespeeld
@@ -81,7 +81,7 @@ def setup():
   pogingen = 0
   page0.screen_load()
 
-  print(f"Geheim: {geheim}")
+  #print(f"Geheim: {geheim}")
 
 def loop():
   global page0, lblGok, lblHint, rotary, gok, MAX_GETAL, geheim, pogingen
