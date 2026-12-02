@@ -4,6 +4,7 @@ from M5 import *
 import m5ui
 import lvgl as lv
 from hardware import Rotary
+import time
 
 
 
@@ -72,6 +73,9 @@ def loop():
   if BtnA.wasClicked():
     lblHint.set_text(hint_voor(gok))
     pogingen = pogingen + 1
+    if gok == geheim:
+      time.sleep(2)
+      nieuw_spel()
     
 
 if __name__ == '__main__':
