@@ -40,6 +40,10 @@ def nieuw_spel():
   MAX_GETAL = 50
   geheim = random.randint(1, MAX_GETAL)
   pogingen = 0
+
+  lblGok.set_text("0")
+  lblHint.set_text("Draai en druk")
+  
   page0.screen_load()
     
 
